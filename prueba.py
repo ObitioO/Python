@@ -1,0 +1,1 @@
+print("Hola mundo desde linux hoy es viernes 20 de febrero de 2026")
